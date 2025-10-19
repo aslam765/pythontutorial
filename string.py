@@ -1,0 +1,9 @@
+s="aslam"
+st="sibi"
+print(s[0])
+print(s[-1])
+print(s[1:4])
+print(s[2:])
+print(s+st)
+print(s*3)
+print(len(s))

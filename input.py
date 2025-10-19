@@ -1,0 +1,7 @@
+name=input("enter yout name")
+age=int(input("enter your age"))
+course=input("enter your course")
+print("age is",age)
+print("name is",name)
+print("course is",course)
+print("next year your age will become",age+1)
